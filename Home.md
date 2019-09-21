@@ -1,1 +1,2 @@
 #Welcome to the CC41-Cortes wiki!
+El empaquetado de piezas es un problema conocido para las industrias, un claro ejemplo es el caso de la industria metalúrgica, en las cuales se necesita cortar piezas metálicas de variadas formas a partir de planchas rectangulares con el menos desperdicio posible.
