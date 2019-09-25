@@ -18,5 +18,10 @@ Al mismo tiempo se empezará a validar si es que la cantidad de planchas definid
 
 ![CAPTURA LECTURA](https://user-images.githubusercontent.com/30440872/65634458-dfdd5b00-dfa3-11e9-890d-c1a7399c1f07.PNG)
 
+Luego procedemos a juntar los resultados obtenidos y retornarlos para empezar con el algoritmo de corte y empaquetamiento
+![image](https://user-images.githubusercontent.com/30440872/65638201-35693600-dfab-11e9-8785-5b1908ca4363.png)
+
+### 2) Establecer prioridad
+Para abarcar este ámbito del problema, y obtener resultados con mayor facilidad 
 
 
