@@ -11,4 +11,12 @@ El principal objetivo es resolver la problemática, teniendo en cuenta los temas
 También encontrar una solución funcional al problema planteado.
 
 ## Estrategias Usadas
-### Procesamiento de datos
+### 1) Procesamiento de datos
+El procesamiento de datos se está desarrollando mediante Listas, se tiene conocimiento que las dos primeras lineas del archivo son Ancho, Alto y Cantidad de items a introducir, por este motivo las guardamos en una lista distinta cada uno.
+A continuación, se sigue leyendo el archivo y a partir de la segunda linea se guardan en una lista el ID(la letra), el ancho,alto y cantidad a introducir, de cada plancha puesta en el archivo.
+Al mismo tiempo se empezará a validar si es que la cantidad de planchas definida, coincide con las ingresadas, en caso no coincidan, se procederá a finalizar el proceso
+
+![Procedimiento de datos](https://ibb.co/yX5tykg)
+
+
+
