@@ -16,7 +16,7 @@ El procesamiento de datos se está desarrollando mediante Listas, se tiene conoc
 A continuación, se sigue leyendo el archivo y a partir de la segunda linea se guardan en una lista el ID(la letra), el ancho,alto y cantidad a introducir, de cada plancha puesta en el archivo.
 Al mismo tiempo se empezará a validar si es que la cantidad de planchas definida, coincide con las ingresadas, en caso no coincidan, se procederá a finalizar el proceso
 
-[Procesamiento de Datos](https://ibb.co/yX5tykg)
+![CAPTURA LECTURA](https://user-images.githubusercontent.com/30440872/65634458-dfdd5b00-dfa3-11e9-890d-c1a7399c1f07.PNG)
 
 
 
