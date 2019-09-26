@@ -25,6 +25,26 @@ Luego procedemos a juntar los resultados obtenidos y retornarlos para empezar co
 ![image](https://user-images.githubusercontent.com/30440872/65638201-35693600-dfab-11e9-8785-5b1908ca4363.png)
 
 ### 2) Establecer prioridad
-Para abarcar este ámbito del problema, y obtener resultados con mayor facilidad, se ha realizado una función en donde se inserte la lista de "rectángulos" leidos, en donde se  
+Para abarcar este ámbito del problema, y obtener resultados con mayor facilidad, se ha realizado una función en donde se inserte la lista de "rectángulos" leidos, en donde se  priorice los rectángulos con mayor tamaño, de esta forma nos aseguramos que los más grandes sean dibujados primero, esta técnica es llamada "Establecer prioridades", junto con este método, se está usando "Corte de guillotina" esto consiste en, como bien dice su nombre, cortar como si fuera una guillotina. Explicando mejor la definición y resumirlo en pocas palabras, se trata de realizar con un solo corte en la plancha, la mayor de soluciones posibles y que el programa sea eficiente, por esta razón vemos si es que lo ponemos horizontal o vertical, según las especificaciones definidas en el archivo leido. Una vez ordenados, llevamos al siguiente paso y la solución central de este problema planteado.
+
+![LECTURA ORDENAR](https://user-images.githubusercontent.com/30440872/65653703-cce67d00-dfdb-11e9-822b-6bbfe73162c7.PNG)
+
+
+### 3) Backtracking
+Ha sido la técnica escogida para desarrollar el problema, debido a la gran cantidad de posibilidades que existen, es la más eficiente ya que posee un espacio de búsqueda, que tiene cada estado de cada rectángulo que se lee.
+#### Explicando el código
+En primer lugar, todos empezarán con prioridad 6, que en este caso a mayor número menor prioridad de estar dibujado primero se tiene. En estas condicionales se compara literalmente en que orientación se van a dibujar, dependiendo claro, si es que en posición horizontal su ancho es mayor que el ancho de la placa, y en la segunda pasada si el ancho es mayor que la altura de la plancha, de igual forma con la altura. De esta forma se halla la orientación, su prioridad, y mejor. 
+Orientación ---> Vertical u Horizontal
+Prioridad ---> Indica su posición en la cola de prioridad( mayor número es menos prioridad)
+Mejor ---> Indica que rectángulo es el que tiene mayor prioridad y depende de la orientación indica como se va a dibujar, sus coordenadas
+
+Dependiendo de su prioridad, se procerderá a volver a reubicarlo para ejecutar de nuevo el backtracking, en un nuevo estado para poder encontrar su posición más eficiente.
+
+Una vez encontrada una solución para ese rectángulo, se procede a agregarlo a una tupla de rectángulos, en donde se guarda su posición y coordenadas.
+
+![backtracking](https://user-images.githubusercontent.com/30440872/65654663-361bbf80-dfdf-11e9-8fb4-b72cb9f99fc8.PNG)
+
+
+
 
 
