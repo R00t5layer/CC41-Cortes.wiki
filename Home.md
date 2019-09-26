@@ -44,7 +44,9 @@ Una vez encontrada una solución para ese rectángulo, se procede a agregarlo a 
 
 ![backtracking](https://user-images.githubusercontent.com/30440872/65654663-361bbf80-dfdf-11e9-8fb4-b72cb9f99fc8.PNG)
 
+## Análisis de Complejidad Algorítmica
 
-
-
+## Conclusiones
+Para el desarrollo de este proyecto se tuvo que pensar mucho en la forma de desarrollarlo, desde leer heurísticas hasta tener que buscar soluciones mucho más avanzadas, si bien es cierto, no existe solución 100% efectiva para este problema.
+Para soluciones pequeñas no es tan dificil su solución, por lo que su el hardware en ese caso no es tan importante, sin embargo, para soluciones con mucho más datos, se necesita hardware muy potente, ya que se verán muchos más estados, también depende mucho de los datos ingresados. La ventaja de usar backtracking es que puedes ver cada estado que puede generar cada rectángulo y en cierta forma encontrarás una solución, y básicamente probarás cada combinación hasta encontrar la que resuelva el problema (usa brute force en muchos casos). Pero la desventaja significativa es esa misma, que se usan muchos recursos para probar todas las soluciones y encontrar una, se podría mejorar con Threads, ya que de esa forma sería un poco más rápida la tarea de buscar los lugares perfectos para posicionar los rectángulos.
 
